@@ -1,0 +1,5 @@
+INFO: Server started
+WARNING: Disk usage high
+ERROR: Connection failed
+INFO: User logged in
+ERROR: Timeout
